@@ -19,12 +19,12 @@
     <div class="policy-title">
       <p class="eyebrow">PRIVACIDAD</p>
       <h1>Política de privacidad</h1>
-      <p>Última actualización: 8 de diciembre de 2026</p>
+      <p>Última actualización: 22 de diciembre de 2026</p>
     </div>
   </header>
 
   <main class="policy">
-    <article lang="es">
+    <article id="es" lang="es">
       <h2>Español</h2>
       <p>Erulo está diseñado para minimizar la recopilación de datos. En la versión actual no necesitás crear una cuenta de Erulo.</p>
 
@@ -32,10 +32,18 @@
       <p>Los documentos, textos de estudio, preguntas, respuestas y progreso se procesan mediante Apple Intelligence y se almacenan localmente en tu dispositivo. Erulo no envía este contenido a un servidor propio ni a proveedores externos de inteligencia artificial.</p>
 
       <h3>Tiempo en Pantalla y Family Controls</h3>
-      <p>Con tu autorización, Erulo usa las tecnologías Family Controls, Managed Settings y Device Activity de Apple para aplicar restricciones a las apps que elegís. Apple representa esas selecciones mediante identificadores opacos; Erulo no accede al contenido ni a la actividad interna de otras aplicaciones.</p>
+      <p>Con tu autorización, Erulo usa las tecnologías Family Controls, Managed Settings y Device Activity de Apple para aplicar restricciones a las apps que elegís. Apple representa esas selecciones mediante identificadores opacos. Erulo no accede al contenido ni a la actividad interna de otras aplicaciones.</p>
 
-      <h3>Diagnósticos</h3>
-      <p>Erulo no incorpora SDK de publicidad ni un servicio independiente de seguimiento o analítica. Apple puede procesar información de diagnósticos y fallos conforme a sus propias políticas y a las opciones que configuraste en tu dispositivo.</p>
+      <h3>Medición de campañas y diagnósticos</h3>
+      <p>Desde la versión 1.1, durante las primeras 48 horas de una instalación nueva, Erulo comunica a iOS un valor numérico que indica hasta qué paso llegaste, desde abrir la app hasta completar un cuestionario. Mediante AdAttributionKit, Apple puede incluir ese valor en informes para la red publicitaria de una campaña compatible, sujeto a sus protecciones de privacidad.</p>
+      <p>Erulo no incluye identificadores personales, apuntes, preguntas, respuestas ni datos de Tiempo en pantalla en ese valor. El permiso de bloqueo y el primer desbloqueo se registran solo en tu dispositivo.</p>
+
+      <h3>Medición opcional de anuncios con Meta</h3>
+      <p>Las versiones 1.0 y 1.1 no incluyen el SDK de Meta. Desde la versión 1.2, la medición con Meta está desactivada de forma predeterminada. Si autorizás el rastreo en iOS, Erulo usa el SDK de Meta para medir qué anuncios generan instalaciones y cómo se usa la app. Meta puede relacionar estos datos con tu actividad en otras apps y sitios para medir y optimizar la publicidad.</p>
+      <p>Meta puede recibir información sobre la instalación, las aperturas y la duración de las sesiones, y si importaste material, generaste preguntas o completaste un cuestionario por primera vez. También puede recibir un identificador de la instalación y, según la configuración de Meta, el identificador del dispositivo para el desarrollador (IDFV), la versión de la app, el modelo del dispositivo, la versión de iOS, la hora de los eventos y la dirección IP de la conexión. El SDK puede generar datos de diagnóstico para analizar fallos técnicos.</p>
+      <p>Erulo configura el SDK para que no recopile el identificador publicitario de Apple (IDFA). Los eventos no incluyen nombres de materias, archivos, apuntes, preguntas, respuestas, resultados ni datos de Tiempo en Pantalla.</p>
+      <p>Podés usar todas las funciones de estudio sin aceptar. Para retirar tu autorización, desactivá Erulo en Ajustes de iOS → Privacidad y seguridad → Rastreo. Esto detiene el registro de nuevos eventos de Erulo para Meta. Si después autorizás el rastreo, Erulo no envía a Meta los hitos de estudio que alcanzaste mientras estaba desactivado. La medición de Apple funciona de manera independiente.</p>
+      <p>Apple puede procesar información de diagnósticos y fallos conforme a sus propias políticas y a las opciones que configuraste en tu dispositivo.</p>
 
       <h3>Soporte</h3>
       <p>Si contactás a soporte, recibiremos la dirección de correo, el mensaje y los archivos que decidas enviar. Usaremos esa información para responder y resolver tu solicitud. No envíes documentos de estudio sensibles.</p>
@@ -43,14 +51,16 @@
       <h3>Eliminación y conservación</h3>
       <p>Podés eliminar materiales y materias desde Erulo, o borrar la app para eliminar sus datos locales. Los mensajes enviados a soporte se conservarán solamente durante el tiempo necesario para atender la consulta y cumplir obligaciones legales aplicables.</p>
 
+      <p>Revocar el permiso o borrar la app no elimina los datos ya enviados. Para pedir ayuda con su eliminación, escribinos al correo de privacidad que figura abajo. La <a href="https://www.facebook.com/privacy/policy/">política de privacidad de Meta</a> explica cómo conserva los datos que recibe y cómo ejercer tus derechos.</p>
+
       <h3>Seguridad y menores</h3>
-      <p>Erulo utiliza las protecciones de almacenamiento y permisos de iOS. Ningún sistema es completamente infalible. Erulo no recopila deliberadamente información personal de menores; las funciones de control requieren autorización del sistema.</p>
+      <p>Erulo utiliza las protecciones de almacenamiento y permisos de iOS. Ningún sistema es completamente infalible. Erulo no recopila deliberadamente información personal de menores. Las funciones de control requieren autorización del sistema.</p>
 
       <h3>Cambios y contacto</h3>
       <p>Podemos actualizar esta política cuando cambien las funciones de Erulo. Publicaremos aquí la fecha de la revisión. Para consultas de privacidad, escribí a <a href="mailto:josearanciba09@gmail.com?subject=Privacidad%20de%20Erulo">josearanciba09@gmail.com</a>.</p>
     </article>
 
-    <article lang="en">
+    <article id="en" lang="en">
       <h2>English</h2>
       <p>Erulo is designed to minimize data collection. The current version does not require you to create an Erulo account.</p>
 
@@ -58,10 +68,18 @@
       <p>Your documents, study text, questions, answers, and progress are processed using Apple Intelligence and stored locally on your device. Erulo does not send this content to its own server or to third-party AI providers.</p>
 
       <h3>Screen Time and Family Controls</h3>
-      <p>With your permission, Erulo uses Apple’s Family Controls, Managed Settings, and Device Activity technologies to restrict only the apps you select. Apple represents selections with opaque identifiers; Erulo cannot access the content or internal activity of other apps.</p>
+      <p>With your permission, Erulo uses Apple’s Family Controls, Managed Settings, and Device Activity technologies to restrict only the apps you select. Apple represents selections with opaque identifiers. Erulo cannot access the content or internal activity of other apps.</p>
 
-      <h3>Diagnostics</h3>
-      <p>Erulo does not include an advertising SDK or an independent tracking or analytics service. Apple may process diagnostic and crash information under its own policies and the settings you chose on your device.</p>
+      <h3>Campaign measurement and diagnostics</h3>
+      <p>Starting with version 1.1, during the first 48 hours of a new installation, Erulo tells iOS how far you progressed, from opening the app to completing a quiz, using a numeric value. Through AdAttributionKit, Apple may include this value in reports to the ad network for an eligible campaign, subject to Apple’s privacy protections.</p>
+      <p>Erulo does not include personal identifiers, notes, questions, answers or Screen Time data in this value. Screen Time authorization and your first unlock are recorded only on your device.</p>
+
+      <h3>Optional ad measurement with Meta</h3>
+      <p>Versions 1.0 and 1.1 do not include the Meta SDK. Starting in version 1.2, measurement with Meta is off by default. If you allow tracking in iOS, Erulo uses the Meta SDK to measure which ads lead to installs and how people use the app. Meta may match this information with activity on other apps and websites to measure and optimize advertising.</p>
+      <p>Meta may receive information about installation, app launches and session duration, and whether you imported material, generated questions or completed a quiz for the first time. It may also receive an installation identifier and, depending on Meta’s configuration, the device identifier for the vendor (IDFV), app version, device model, iOS version, event timestamps and the IP address of the connection. The SDK may generate diagnostic data to investigate technical failures.</p>
+      <p>Erulo configures the SDK to disable collection of Apple’s advertising identifier (IDFA). Events exclude subject names, files, notes, questions, answers, scores and Screen Time data.</p>
+      <p>All study features work if you decline. To withdraw permission, turn off Erulo in iOS Settings → Privacy &amp; Security → Tracking. This stops Erulo from logging new events for Meta. If you later allow tracking, Erulo does not send Meta study milestones you reached while tracking was off. Apple’s measurement works independently.</p>
+      <p>Apple may process diagnostic and crash information under its own policies and the settings you chose on your device.</p>
 
       <h3>Support</h3>
       <p>If you contact support, we receive the email address, message, and files you choose to send. We use this information to answer and resolve your request. Please do not send sensitive study documents.</p>
@@ -69,8 +87,10 @@
       <h3>Deletion and retention</h3>
       <p>You can delete materials and subjects inside Erulo, or delete the app to remove its local data. Support messages are retained only as long as necessary to handle the request and meet applicable legal obligations.</p>
 
+      <p>Revoking permission or deleting the app does not erase data already sent. For help requesting deletion, contact us at the privacy email below. See <a href="https://www.facebook.com/privacy/policy/">Meta’s Privacy Policy</a> for details on retention and how to exercise your rights.</p>
+
       <h3>Security and children</h3>
-      <p>Erulo relies on iOS storage and permission protections. No system is completely infallible. Erulo does not knowingly collect personal information from children; control features require system authorization.</p>
+      <p>Erulo relies on iOS storage and permission protections. No system is completely infallible. Erulo does not knowingly collect personal information from children. Control features require system authorization.</p>
 
       <h3>Changes and contact</h3>
       <p>We may update this policy as Erulo’s features change. The revision date will be posted here. For privacy questions, contact <a href="mailto:josearanciba09@gmail.com?subject=Erulo%20Privacy">josearanciba09@gmail.com</a>.</p>
